@@ -1,10 +1,9 @@
 ## <h1 align="left"> Olá, sou a Patricia 😄 </h1>
 
-Atualmente estou cursando Análise e Desenolvimento de Sistemas💻👩‍🎓
-</br>
-</br>
+ Desenvolvedora backend em formação 💻👩‍🎓
 </br>
 ### 🖥️ Esou aprendendo as seguintes Tecnologias : 
+</br>
 </br>
 
 <code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title = "JAVASCRIPT"/></code>
