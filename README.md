@@ -12,11 +12,4 @@ Atualmente estou cursando Análise e Desenolvimento de Sistemas💻👩‍🎓
 <code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title = "GITHUB"/></code>
 <code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title = "MYSQL"/></code>
 
-</br>
-<p align="center">
-<a href="https://github.com/patricialima1992/patricialima1992">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=patricialima1992&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=patricia1992&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-</br>
+
