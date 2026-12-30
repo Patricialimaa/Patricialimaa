@@ -2,7 +2,7 @@
 
  Desenvolvedora backend em formação 💻👩‍🎓
 </br>
-### 🖥️ Esou aprendendo as seguintes Tecnologias : 
+### 🖥️ Estou aprendendo as seguintes Tecnologias : 
 </br>
 </br>
 
